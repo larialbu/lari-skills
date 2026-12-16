@@ -3,6 +3,7 @@
 ## Unreleased
 
 ### Added
+- `token-saver` skill (beta): terse, zero-fluff response mode to save output tokens while keeping technical facts verbatim.
 - `lesson` skill (beta): single-file HTML concept lesson grounded in primary sources (world map -> failure -> root cause -> solution).
 - `tech-content-scripter` skill (beta): cliché-free Reels and technical Carousel scripts.
 - `socratic-code-mentor` skill (beta): Socratic code review tutor for students and junior developers.

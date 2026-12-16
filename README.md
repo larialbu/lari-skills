@@ -1,4 +1,4 @@
-<p align="center"><img alt="Agent Skills" src="https://img.shields.io/badge/Agent-skills-D97757?style=flat-square&labelColor=1B2632"> <img alt="Skills" src="https://img.shields.io/badge/skills-12-2F8A5B?style=flat-square&labelColor=1B2632"> <img alt="Status beta" src="https://img.shields.io/badge/status-beta-B87A12?style=flat-square&labelColor=1B2632"> <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-8A6A3F?style=flat-square&labelColor=1B2632"></a></p>
+<p align="center"><img alt="Agent Skills" src="https://img.shields.io/badge/Agent-skills-D97757?style=flat-square&labelColor=1B2632"> <img alt="Skills" src="https://img.shields.io/badge/skills-13-2F8A5B?style=flat-square&labelColor=1B2632"> <img alt="Status beta" src="https://img.shields.io/badge/status-beta-B87A12?style=flat-square&labelColor=1B2632"> <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-8A6A3F?style=flat-square&labelColor=1B2632"></a></p>
 
 <p align="center"><a href="README.pt-BR.md">Português</a></p>
 
@@ -27,6 +27,8 @@
 | [`video-edit-style`](skills/beta/video-edit-style) | Maintain a living `edit-style.md` guide, calibrate from clips, and log edit corrections. | `/video-edit-style calibrate clips/` |
 | **Study & Learning** | | |
 | [`lesson`](skills/beta/lesson) | Single self-contained HTML lesson: world map, problem -> failure -> root cause -> concept, from primary sources. | `/lesson idempotency keys` |
+| **Workflow & Productivity** | | |
+| [`token-saver`](skills/beta/token-saver) | Terse, zero-fluff response mode that cuts output tokens while keeping every technical fact verbatim. | `/token-saver` |
 
 Each skill's folder has its own `README.md` with usage, requirements, and an example.
 
