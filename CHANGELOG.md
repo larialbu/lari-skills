@@ -3,6 +3,7 @@
 ## Unreleased
 
 ### Added
+- `lesson` skill (beta): single-file HTML concept lesson grounded in primary sources (world map -> failure -> root cause -> solution).
 - `tech-content-scripter` skill (beta): cliché-free Reels and technical Carousel scripts.
 - `socratic-code-mentor` skill (beta): Socratic code review tutor for students and junior developers.
 - `video-edit-style` skill (beta): living `edit-style.md` calibration, safe-zone/cut checks, and correction log.
